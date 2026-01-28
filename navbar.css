@@ -1,0 +1,106 @@
+/* navbar.css - matches StudentHomepage.php navbar */
+.navibar {
+  width: 100%;
+  background: #ffedb2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #3B1E07;
+  padding: 0 40px;
+  height: 60px;
+  box-sizing: border-box;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.branding {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.branding img {
+  height: 42px;
+}
+
+.brand-name {
+  color: #3B1E07;
+  font-size: 1.7em;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-decoration: none;
+  margin: 0;
+}
+
+.navlinks {
+  display: flex;
+  gap: 32px;
+  font-weight: bold;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.navlinks a {
+  color: #3B1E07;
+  text-decoration: none;
+  font-size: 1.08rem;
+  padding: 8px 18px;
+  border-radius: 7px;
+  transition: background 0.2s, color 0.2s;
+  letter-spacing: 0.5px;
+}
+
+.navlinks a:hover, .navlinks a.active {
+  background: #cd9d91;
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(60, 30, 7, 0.18); /* timbul effect */
+  transform: translateY(-2px) scale(1.04);       /* slight lift and grow */
+}
+
+.rightsection {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.searchbar {
+  background-color: white;
+  border-radius: 30px;
+  padding: 5px 15px;
+  display: flex;
+  align-items: center;
+}
+
+.searchbar input[type="text"] {
+  border: none;
+  outline: none;
+  padding: 5px;
+  background: transparent;
+  font-size: 1rem;
+}
+
+.icon {
+  display: flex;
+  gap: 10px;
+}
+
+
+
+@media (max-width: 700px) {
+  .navibar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 10px;
+  }
+  .navlinks {
+    gap: 14px;
+    margin: 10px 0;
+  }
+  .rightsection {
+    margin-top: 10px;
+    width: 100%;
+    justify-content: flex-end;
+  }
+}

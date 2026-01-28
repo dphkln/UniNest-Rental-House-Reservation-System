@@ -1,0 +1,24 @@
+.main-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+  background: transparent;
+  align-items: stretch; /* NEW */
+}
+
+.left-section, .right-section {
+  display: flex;
+  flex-direction: column;
+  height: 100%; /* NEW */
+}
+
+.review-box {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  flex: 1 1 auto; /* NEW */
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}

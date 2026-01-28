@@ -1,0 +1,29 @@
+        .sidebar {
+            width: 220px;
+            background-color: #5d3d3d;
+            color: white;
+            position: sticky;
+            top: 60px;
+            padding-top: 30px;
+            height: calc(100vh - 60px);
+            overflow-y: auto;
+        }
+        .sidebar a {
+            display: block;
+            padding: 15px 25px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            border-left: 4px solid transparent;
+            border-radius: 7px;
+            letter-spacing: 0.5px;
+            font-size: 1.08rem;
+            transition: background 0.2s, color 0.2s, box-shadow 0.2s, transform 0.2s;
+        }
+        .sidebar a:hover, .sidebar a.active {
+            background: #cd9d91;
+            color: #fff;
+            box-shadow: 0 4px 16px rgba(60, 30, 7, 0.18);
+            border-left: 4px solid #fff8e2;
+            transform: translateY(-2px) scale(1.04);
+        }
